@@ -58,7 +58,7 @@ ormsgpack==1.12.2
 packaging==26.0
 passlib==1.7.4
 propcache==0.4.1
-pyasn1==0.6.2
+pyasn1==0.6.4
 pycparser==3.0
 pydantic==2.12.5
 pydantic-core==2.41.5
